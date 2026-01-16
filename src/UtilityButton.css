@@ -1,0 +1,20 @@
+.utility-btn {
+  padding: 8px 18px;
+  border: 1px solid #149eca;
+  border-radius: 20px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover par transparent background */
+.utility-btn:hover {
+  background: rgba(20, 158, 202, 0.1);
+}
+
+/* Click ke baad blue color */
+.utility-btn.active {
+  background-color: #149eca;
+  color: white;
+}
